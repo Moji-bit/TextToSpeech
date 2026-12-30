@@ -1,52 +1,22 @@
-# 🎙️ Text-to-Speech App 🗣️
+# Text-to-Speech — early project
 
-Turn your text into voice with **Text-to-Speech** – a super simple yet powerful app! 🚀 Whether you’re practicing pronunciation, creating audio notes, or just having fun, this app has got you covered! 🎉
+This repository documents an early Python desktop application idea from January 2025: providing a simple interface for converting text to spoken audio.
 
----
+## Current repository status
 
-## 🌟 Features  
-- **🎤 Text-to-Speech Conversion**: Type any text and listen to it come alive with a click!  
-- **💻 Clean Interface**: Minimalistic design powered by Tkinter for an easy user experience.  
-- **⚡ Quick and Efficient**: Instant audio generation using the powerful pyttsx3 library.  
+**Historical prototype — incomplete.** The current [text_to_speech.py](text_to_speech.py) contains a duplicate of the earlier Tkinter/TextBlob spelling-checker prototype, not a functioning text-to-speech implementation. The original repository history is preserved.
 
----
+The documented concept was a Tkinter text-entry interface with a Speak button and local speech synthesis, potentially using `pyttsx3`. This functionality is **not implemented in the current file**.
 
-## 🛠️ Requirements  
-Ensure you have these installed:  
-- **Python 3.x**  
-- **Tkinter** (comes pre-installed with Python)  
-- **pyttsx3**  
+## A future update could include
 
-Install `pyttsx3` with this command:  
-```bash
-pip install pyttsx3
-```
+- A dedicated speech-synthesis implementation
+- Voice, playback rate and volume controls
+- Clear handling of missing system voices and audio errors
+- Tests for text handling and a verified platform-specific setup guide
 
----
+For the actual early spelling correction application, see [Moji Spelling Checker](https://github.com/Moji-bit/SpellingChecker).
 
-## 🚀 How to Use  
-1. **Run the app**: Start the Python script.  
-2. **Enter your text**: Type any word or sentence in the input box.  
-3. **Click "Speak"**: Hit the **Speak** button and listen to your text being spoken out loud. 🎧  
+## About
 
----
-
-## 📂 What's Included?  
-- **Minimalistic Code**: Easy-to-read Python script that’s beginner-friendly! 🧑‍💻  
-
----
-
-## 🎬 How to Get Started  
-1. Save the script as `text_to_speech.py`.  
-2. Run the script:  
-   ```bash
-   python text_to_speech.py
-   ```  
-3. Enjoy the magic of hearing your text spoken aloud! 🔊  
-
----
-
-💡 **Pro Tip**: Use this app for learning languages, practicing speech, or even as an accessibility tool! 🌟  
-
-Let **Text-to-Speech** make your words heard! 🎙️  
-Happy speaking! 🎉✨
+This repository is retained as a historical development experiment rather than a finished product. For current speech-processing and meeting documentation work, see [Protokolle](https://mojora.ai/projekte/mojora-ai-protocol) and [my GitHub profile](https://github.com/Moji-bit).
